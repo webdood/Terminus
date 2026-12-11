@@ -1,0 +1,19 @@
+{
+  "name": "terminus",
+  "version": "1.0.0",
+  "description": "Terminus was the ancient Roman god of boundaries, borders, and property markers. His name comes from the Latin word for \"boundary stone\" or \"limit,\"",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  },
+  "private": "true"
+}
